@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Para Gaby 💜</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Arial, sans-serif}
+    body{
+      min-height:100vh;
+      background:linear-gradient(135deg,#080812,#1b102b,#2b1240);
+      color:white;
+      overflow-x:hidden;
+    }
+    .container{
+      max-width:900px;
+      margin:auto;
+      padding:30px 20px;
+      text-align:center;
+    }
+    .card{
+      background:rgba(255,255,255,.08);
+      border:1px solid rgba(255,255,255,.15);
+      border-radius:25px;
+      padding:25px;
+      margin:20px 0;
+      box-shadow:0 0 30px rgba(180,90,255,.25);
+      backdrop-filter:blur(10px);
+      animation:fade .9s ease;
+    }
+    h1{
+      font-size:2.4rem;
+      margin-bottom:15px;
+      color:#e7c8ff;
+    }
+    h2{color:#d9a7ff;margin-bottom:12px}
+    p{
+      line-height:1.7;
+      font-size:1.05rem;
+      color:#f2eaff;
+    }
+    button{
+      margin-top:18px;
+      padding:14px 22px;
+      border:none;
+      border-radius:30px;
+      background:linear-gradient(135deg,#b45cff,#ff8bd1);
+      color:white;
+      font-weight:bold;
+      cursor:pointer;
+      transition:.3s;
+    }
+    button:hover{transform:scale(1.06)}
+    .hidden{display:none}
+    .heart{
+      position:fixed;
+      animation:float 5s linear infinite;
+      color:#ff8bd1;
+      opacity:.7;
+      font-size:22px;
+    }
+    .mini{
+      display:grid;
+      gap:12px;
+      margin-top:15px;
+    }
+    .option{
+      background:rgba(255,255,255,.1);
+      padding:15px;
+      border-radius:18px;
+      cursor:pointer;
+      transition:.3s;
+    }
+    .option:hover{
+      background:rgba(255,255,255,.2);
+      transform:translateY(-3px);
+    }
+    footer{
+      opacity:.8;
+      margin-top:30px;
+      font-size:.9rem;
+    }
+    @keyframes fade{
+      from{opacity:0;transform:translateY(25px)}
+      to{opacity:1;transform:translateY(0)}
+    }
+    @keyframes float{
+      from{transform:translateY(100vh)}
+      to{transform:translateY(-10vh)}
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <div class="card">
+    <h1>Gaby, esse cantinho é só seu 💜</h1>
+    <p>
+      Eu fiz isso pensando em você, no seu coração, no seu cansaço,
+      nas suas dores e em tudo que às vezes você guarda aí dentro sem conseguir explicar.
+      Não é só um site. É um pedido de desculpas, um abraço e um jeito simples de dizer:
+      você é muito importante pra mim.
+    </p>
+    <button onclick="mostrar('desculpa')">Abrir meu coração</button>
+  </div>
+
+  <div id="desculpa" class="card hidden">
+    <h2>Me desculpa por hoje… e por outros dias</h2>
+    <p>
+      Gaby, eu sinto muito pelo que eu fiz hoje e também pelas vezes em que eu errei
+      em outros dias. Às vezes eu posso acabar te deixando mais pesada quando tudo
+      que eu queria era ser paz pra você.  
+      Eu não quero ser motivo de dor, confusão ou cansaço no seu coração.
+      Quero aprender a te entender melhor, te respeitar mais e cuidar de você do jeito
+      que você merece.
+    </p>
+    <button onclick="mostrar('forca')">Continuar</button>
+  </div>
+
+  <div id="forca" class="card hidden">
+    <h2>Eu vejo o quanto você é forte</h2>
+    <p>
+      Eu sei que sua escala de trabalho te cansa muito. Sei que tem dias em que você
+      chega no limite, em que seu corpo pesa, sua cabeça fica cheia e seu coração só
+      queria descanso.  
+      Mesmo assim, você continua. E isso diz muito sobre a mulher incrível que você é.
+      Eu admiro sua força, mesmo quando você mesma não consegue enxergar.
+    </p>
+    <button onclick="mostrar('ela')">Ler mais</button>
+  </div>
+
+  <div id="ela" class="card hidden">
+    <h2>Sobre você não conseguir ser você mesma às vezes</h2>
+    <p>
+      Eu sei que tem momentos em que você talvez não consiga agir como queria,
+      falar como queria ou demonstrar tudo do jeito que sente.  
+      E tudo bem. Eu não quero te julgar por isso.  
+      Quero que você saiba que, comigo, você não precisa fingir estar bem o tempo todo.
+      Você pode ser sincera, pode falar, pode desabafar, pode existir sem medo.
+    </p>
+    <button onclick="mostrar('jogo')">Uma parte especial</button>
+  </div>
+
+  <div id="jogo" class="card hidden">
+    <h2>Mini jogo da Gaby 💜</h2>
+    <p>Escolha uma mensagem para receber um carinho:</p>
+
+    <div class="mini">
+      <div class="option" onclick="resposta('Você é mais forte do que imagina, Gaby. Mesmo cansada, você continua brilhando.')">
+        Quando estiver cansada
+      </div>
+      <div class="option" onclick="resposta('Você não precisa carregar tudo sozinha. Eu quero ser abrigo, não peso.')">
+        Quando estiver triste
+      </div>
+      <div class="option" onclick="resposta('Seu jeito, seu sorriso e sua presença têm um valor enorme pra mim.')">
+        Quando esquecer seu valor
+      </div>
+      <div class="option" onclick="resposta('Eu errei, mas meu sentimento por você é verdadeiro. Quero melhorar por nós.')">
+        Quando lembrar dos meus erros
+      </div>
+    </div>
+
+    <p id="resposta" style="margin-top:20px;color:#ffd6f1;font-weight:bold"></p>
+    <button onclick="mostrar('final')">Última mensagem</button>
+  </div>
+
+  <div id="final" class="card hidden">
+    <h2>Minha última mensagem pra você</h2>
+    <p>
+      Gaby, eu quero que esse site te lembre que você é amada, admirada e muito especial.
+      Eu não quero apagar suas dores como se elas não existissem, mas quero estar do seu lado
+      nos dias difíceis e nos dias bons também.  
+      Me desculpa por cada momento em que eu falhei com você.  
+      Eu quero ser melhor, te tratar com mais cuidado e fazer você sentir que merece amor
+      de verdade, sem medo, sem pressão e sem precisar esconder o que sente.
+    </p>
+    <p style="margin-top:15px;color:#ffc7ef">
+      Feito com carinho, pensando em você. 💜
+    </p>
+  </div>
+
+  <footer>
+    Para Gaby, com amor, cuidado e pedido sincero de desculpas.
+  </footer>
+</div>
+
+<script>
+  function mostrar(id){
+    document.getElementById(id).classList.remove("hidden");
+    document.getElementById(id).scrollIntoView({behavior:"smooth"});
+  }
+
+  function resposta(texto){
+    document.getElementById("resposta").innerText = texto;
+  }
+
+  setInterval(()=>{
+    const h=document.createElement("div");
+    h.className="heart";
+    h.innerHTML="💜";
+    h.style.left=Math.random()*100+"vw";
+    h.style.animationDuration=(3+Math.random()*4)+"s";
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),6000);
+  },700);
+</script>
+
+</body>
+</html>
